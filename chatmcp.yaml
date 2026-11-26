@@ -1,0 +1,10 @@
+# ChatMCP 配置示例
+# 用法：把 mcpServers 段合并进 ChatMCP 的配置文件。
+mcpServers:
+  weather:
+    command: python
+    args:
+      - server.py
+    env: {}
+    # Windows 下如果 python 不在 PATH，改成解释器绝对路径，例如：
+    # command: C:\Users\you\anaconda3\python.exe
